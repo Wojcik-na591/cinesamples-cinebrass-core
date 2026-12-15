@@ -71,3 +71,4 @@ Yes. Both install to separate content subdirectories and register distinct plugi
 Cinesamples and Cinebrass are trademarks of Cinesamples, Inc. This release notes page is published for Windows users of Cinebrass Core and is not an official Cinesamples document. Sample content licensing is governed by the terms accepted during purchase.
 
 <!-- m:88e1a3c81f -->
+
